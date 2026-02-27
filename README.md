@@ -93,3 +93,12 @@ The app connects to the **Stellar Testnet** via Horizon API:
 
 - The app uses Stellar Testnet, so you can use testnet XLM for testing
 - To get testnet XLM, use the [Stellar Testnet Friendbot](https://friendbot.stellar.org)
+
+## Working Screenshots
+
+<img width="1920" height="947" alt="{39378A53-633C-46D5-82D9-79B0C9227ECB}" src="https://github.com/user-attachments/assets/3d1d6138-0d80-4030-9d5a-4f82ee97cdfe" />
+
+<img width="1917" height="937" alt="{1C413523-D758-400E-B719-ACB5C0D5C5EB}" src="https://github.com/user-attachments/assets/40d2c44c-6944-453b-b324-0f8a72470857" />
+
+
+
